@@ -1,5 +1,4 @@
-
-#  Aquí se listan los recursos y herramientas externas que se utilizaron:
+###   Aquí se listan los recursos y herramientas externas que se utilizaron:
 
 ***
 
