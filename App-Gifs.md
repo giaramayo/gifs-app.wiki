@@ -1,3 +1,0 @@
-### Demostración###  de la app 
-
-***
