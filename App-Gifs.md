@@ -1,1 +1,1 @@
-Welcome to the gifs-app wiki!
+Demostración de la app 
